@@ -16,6 +16,14 @@
 
 ### 📚 References
 
+- 🔗 [MDN: HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)
+- 🔗 [MDN: HTML Elements Reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
+- 🔗 [HTML Entities Character Chart](https://html.spec.whatwg.org/multipage/named-characters.html#named-character-references)
+- 🔗 [MDN Web Glossary: Semantics](https://developer.mozilla.org/en-US/docs/Glossary/Semantics)
+- 🔗 [w3Schools: Semantic HTML](https://www.w3schools.com/html/html5_semantic_elements.asp)
+- 
+- 🔗 [MDN: Document and Website Structure](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Document_and_website_structure)
+- 
 - 🔗 [MDN: CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
 - 🔗 [MDN: CSS Basics](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/CSS_basics)
 - 🔗 [MDN: Applying Color to HTML Elements using CSS](https://developer.mozilla.org/en-US/docs/Web/HTML/Applying_color)
@@ -47,6 +55,14 @@
 - 🔗 [Get BEM: Introduction](http://getbem.com/introduction/)
 - 🔗 [MDN: Grid and The Danger of Markup Flattening](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout/CSS_Grid_Layout_and_Accessibility#grid_and_the_danger_of_markup_flattening)
 - 🔗 [CanIUse.com: display: contents](https://caniuse.com/?search=display%3A%20contents)
+
+- ### 📚 HTML Table References: 
+- 🔗 [MDN: Table Basics](https://developer.mozilla.org/en-US/docs/Learn/HTML/Tables/Basics)
+- 🔗 [MDN: Advanced Tables and Accessibility](https://developer.mozilla.org/en-US/docs/Learn/HTML/Tables/Advanced)
+
+### 📚 HTML Forms References: 
+- 🔗 [MDN: Web Forms](https://developer.mozilla.org/en-US/docs/Learn/Forms)
+- 🔗 [MDN: Form Element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form)
 
 ### 📚 Typography Resources:
 - 🔗 [MDN: Fundamental Text and Font Styling](https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_text/Fundamentals)
